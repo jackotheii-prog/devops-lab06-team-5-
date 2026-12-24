@@ -24,3 +24,11 @@ def percent(part, whole):
     if whole == 0:
         raise ValueError("whole ต้องไม่เป็น 0")
     return part / whole * 100
+
+def factorial(n):
+    if n < 0:
+        raise ValueError("ต้องไม่ติดลบ")
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
